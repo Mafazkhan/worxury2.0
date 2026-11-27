@@ -15,466 +15,487 @@
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/hero.css">
+    <link rel="stylesheet" href="assets/css/services.css">
 </head>
 
 <body>
 
     <div class="ambient-bg"></div>
 
-    <!-- NAVBAR -->
-    <header class="navbar" id="navbar">
-
-        <div class="nav-inner">
-
-            <a href="#home" class="brand">
-                <img
-                    src="assets/images/worxury-logo-white.png"
-                    alt="WORXURY"
-                    class="brand-logo"
-                >
-            </a>
-
-            <nav class="nav-links" id="navLinks">
-
-                <a href="#home" class="nav-link active">Home</a>
-
-                <a href="#services" class="nav-link">
-                    Services <span>⌄</span>
-                </a>
-
-                <a href="#renovations" class="nav-link">
-                    Renovations <span>⌄</span>
-                </a>
-
-                <a href="#portfolio" class="nav-link">Portfolio</a>
-
-                <a href="#about" class="nav-link">About</a>
-
-                <a href="#contact" class="nav-link">Contact</a>
-
-            </nav>
-
-            <a href="#contact" class="nav-cta">
-                Book Now
-                <span>↗</span>
-            </a>
-
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open navigation"
-                aria-expanded="false"
-                aria-controls="navLinks"
-            >
-                <span></span>
-                <span></span>
-            </button>
-
-        </div>
-
-    </header>
-
-
-    <!-- HERO -->
-    <main>
-
-        <section class="hero" id="home">
-
-            <div class="hero-background"></div>
-
-            <div class="hero-overlay"></div>
-
-            <div class="hero-light"></div>
-
-            <!-- Decorative blue curves -->
-            <div class="hero-ribbon ribbon-left"></div>
-            <div class="hero-ribbon ribbon-right"></div>
-
-
-            <!-- HERO CONTENT -->
-            <div class="hero-content">
-
-                <div class="eyebrow reveal">
-                    <span></span>
-                    PREMIUM HOME SERVICES
-                    <span></span>
-                </div>
-
-                <h1 class="hero-title reveal">
-                    Premium Home
-                    <br>
-                    Services in
-                    <span class="gradient-text">Bangalore</span>
-                </h1>
-
-                <p class="hero-description reveal">
-                    Renovations · Interiors · Elite Maintenance
-                    <br class="desktop-break">
-                    Delivered with Excellence
-                </p>
-
-                <div class="hero-actions reveal">
-
-                    <a href="#contact" class="primary-btn magnetic">
-                        <span>Book Your Consultation</span>
-                        <span class="btn-arrow">→</span>
-                    </a>
-
-                    <a href="#portfolio" class="watch-btn">
-
-                        <span class="play-circle">▶</span>
-
-                        <span>Watch Our Work</span>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- SCROLL INDICATOR -->
-            <a href="#services" class="scroll-indicator">
-
-                <span class="scroll-icon">
-                    <span></span>
-                </span>
-
-                <span class="scroll-label">SCROLL TO EXPLORE</span>
-
-            </a>
-
-
-            <!-- Bottom atmospheric glow -->
-            <div class="hero-bottom-glow"></div>
-
-        </section>
-
-        <!-- Hero section end -->
-
-
-       
+    
 <!-- =========================================
-     SECTION 02 — SIGNATURE SERVICES
+     WORXURY — NAVBAR
 ========================================= -->
 
-<section class="services-section" id="services">
+<header class="navbar" id="navbar">
 
-    <!-- Architectural background -->
-    <div class="services-grid-bg"></div>
-    <div class="services-glow services-glow-left"></div>
-    <div class="services-glow services-glow-right"></div>
+    <div class="nav-inner">
 
-    <div class="services-orbit orbit-one"></div>
-    <div class="services-orbit orbit-two"></div>
+        <!-- BRAND -->
+        <a href="#home" class="brand" aria-label="WORXURY Home">
+            <img
+                src="assets/images/worxury-logo-white.png"
+                alt="WORXURY"
+                class="brand-logo"
+            >
+        </a>
 
-    <!-- Section heading -->
-    <div class="services-heading" data-scene-reveal>
+        <!-- DESKTOP NAVIGATION -->
+        <nav class="nav-links" id="navLinks">
 
-        <div class="section-eyebrow">
+            <a href="#home" class="nav-link active">Home</a>
+
+            <a href="#services" class="nav-link">
+                Services <span class="nav-chevron">⌄</span>
+            </a>
+
+            <a href="#renovations" class="nav-link">
+                Renovations <span class="nav-chevron">⌄</span>
+            </a>
+
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+
+            <a href="#about" class="nav-link">About</a>
+
+            <a href="#contact" class="nav-link">Contact</a>
+
+        </nav>
+
+        <!-- NAV CTA -->
+        <a href="#contact" class="nav-cta">
+            <span>Book Now</span>
+            <span class="nav-cta-arrow">↗</span>
+        </a>
+
+        <!-- MOBILE MENU -->
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="navLinks"
+        >
             <span></span>
-            OUR SERVICES
+            <span></span>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================
+     WORXURY — HERO SECTION
+========================================= -->
+
+<main>
+
+<section class="hero" id="home">
+
+    <!-- BACKGROUND IMAGE -->
+    <div class="hero-background"></div>
+
+    <!-- DARK BLUE IMAGE OVERLAY -->
+    <div class="hero-overlay"></div>
+
+    <!-- ATMOSPHERIC BLUE LIGHT -->
+    <div class="hero-light"></div>
+
+    <!-- DECORATIVE ARCHITECTURAL CURVES -->
+    <div class="hero-ribbon ribbon-left"></div>
+    <div class="hero-ribbon ribbon-right"></div>
+
+
+    <!-- LARGE BRAND WATERMARK -->
+    <div class="hero-wordmark" aria-hidden="true">
+        WORXURY
+    </div>
+
+
+    <!-- MAIN HERO CONTENT -->
+    <div class="hero-content">
+
+        <div class="eyebrow hero-enter">
+            <span></span>
+            THE ART OF BETTER LIVING
             <span></span>
         </div>
 
-        <h2>
-            Our Signature
-            <span class="gradient-text">Services</span>
-        </h2>
 
-        <p>
-            Transforming spaces with premium craftsmanship
-            and innovation.
+        <h1 class="hero-title hero-enter">
+
+            <span class="title-line">
+                Premium Home
+            </span>
+
+            <span class="title-line">
+                Services in
+                <span class="gradient-text">Bangalore.</span>
+            </span>
+
+        </h1>
+
+
+        <p class="hero-description hero-enter">
+
+            Renovations · Interiors · Elite Maintenance
+            <br class="desktop-break">
+            Delivered with Excellence
+
         </p>
+
+
+        <!-- HERO BUTTONS -->
+        <div class="hero-actions hero-enter">
+
+            <a href="#contact" class="primary-btn magnetic">
+
+                <span>Book Your Consultation</span>
+
+                <span class="btn-arrow">↗</span>
+
+            </a>
+
+
+            <a href="#portfolio" class="watch-btn">
+
+                <span class="play-circle">
+                    <span>▶</span>
+                </span>
+
+                <span>Watch Our Work</span>
+
+            </a>
+
+        </div>
 
     </div>
 
 
-    <!-- Carousel -->
-    <div class="services-carousel" id="servicesCarousel" data-scene-reveal>
+    <!-- SIDE BRAND SIGNATURE -->
+    <div class="hero-side-label">
+        WORXURY — BANGALORE, INDIA
+    </div>
 
-        <div class="services-track" id="servicesTrack">
 
-            <!-- CARD 01 -->
-            <article class="service-card" data-index="0">
+    <!-- SCROLL INDICATOR -->
+    <a href="#services" class="scroll-indicator">
 
-                <div class="service-image">
+        <span class="scroll-icon">
+            <span></span>
+        </span>
 
-                    <img
-                        src="assets/images/false-ceiling.jpg"
-                        alt="Luxury false ceiling with architectural lighting"
-                    >
+        <span class="scroll-label">
+            SCROLL TO EXPLORE
+        </span>
 
-                    <div class="service-image-overlay"></div>
+    </a>
 
-                    <span class="service-number">01 / 04</span>
 
-                    <span class="service-tag">SIGNATURE CRAFT</span>
+    <!-- BOTTOM BLUE LIGHT -->
+    <div class="hero-bottom-glow"></div>
 
-                </div>
+</section>
 
-                <div class="service-info">
+<!-- HERO ENDS -->
 
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none">
-                            <path d="M3 8L12 3L21 8V19H3V8Z"/>
-                            <path d="M3 8H21"/>
-                            <path d="M7 8V19M17 8V19"/>
-                            <path d="M8 13H16"/>
-                        </svg>
+
+
+
+<!-- ==========================================
+     WORXURY — SERVICES SECTION
+     FULL SCREEN ARCHITECTURAL EXPERIENCE
+=========================================== -->
+
+<section class="services-section" id="services">
+
+    <!-- Background atmosphere -->
+
+    <div class="services-bg">
+        <div class="services-grid"></div>
+        <div class="services-light light-one"></div>
+        <div class="services-light light-two"></div>
+    </div>
+
+    <!-- Main content -->
+
+    <div class="services-inner">
+
+        <!-- Section heading -->
+
+        <header class="services-heading reveal-heading">
+
+            <div class="services-eyebrow">
+                <span></span>
+                THE WORXURY EXPERIENCE
+                <span></span>
+            </div>
+
+            <h2>
+                Spaces Reimagined.
+                <span>Living Elevated.</span>
+            </h2>
+
+            <p>
+                Every detail matters. Every space tells a story.
+                Discover thoughtfully executed transformations
+                designed around the way you live.
+            </p>
+
+        </header>
+
+
+        <!-- Services carousel -->
+
+        <div class="services-carousel">
+
+            <div class="services-track" id="servicesTrack">
+
+                <!-- 01 FALSE CEILING -->
+
+                <article class="service-card">
+
+                    <div class="service-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85"
+                            alt="Luxury architectural interior and ceiling"
+                            loading="eager"
+                        >
+
+                        <div class="image-shade"></div>
+
+                        <div class="service-index">01</div>
+
+                        <div class="image-caption">
+                            ARCHITECTURAL FINISHES
+                        </div>
+
                     </div>
 
-                    <div class="service-details">
+                    <div class="service-info">
 
-                        <span class="service-category">
-                            ARCHITECTURAL FINISHES
-                        </span>
+                        <div class="service-meta">
+                            LIGHT / FORM / DETAIL
+                            <span>↗</span>
+                        </div>
 
-                        <h3>Premium False Ceilings</h3>
+                        <h3>False Ceiling</h3>
 
                         <p>
-                            Sculpting extraordinary spaces through
-                            elegant ceiling designs and ambient lighting.
+                            Sculptural ceiling designs, layered
+                            illumination and architectural detailing
+                            that redefine your space.
                         </p>
 
                         <a href="#contact" class="service-link">
-                            Explore Service
-                            <span>↗</span>
+                            Discover Service <span>↗</span>
                         </a>
 
                     </div>
 
-                </div>
-
-            </article>
+                </article>
 
 
-            <!-- CARD 02 -->
-            <article class="service-card" data-index="1">
+                <!-- 02 HOME RENOVATION -->
 
-                <div class="service-image">
+                <article class="service-card">
 
-                    <img
-                        src="assets/images/interior-design.jpg"
-                        alt="Premium modern home renovation"
-                    >
+                    <div class="service-image">
 
-                    <div class="service-image-overlay"></div>
+                        <img
+                            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85"
+                            alt="Luxury home renovation and living room"
+                            loading="eager"
+                        >
 
-                    <span class="service-number">02 / 04</span>
+                        <div class="image-shade"></div>
 
-                    <span class="service-tag">COMPLETE TRANSFORMATION</span>
+                        <div class="service-index">02</div>
 
-                </div>
+                        <div class="image-caption">
+                            COMPLETE TRANSFORMATION
+                        </div>
 
-                <div class="service-info">
-
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none">
-                            <path d="M3 11L12 3L21 11"/>
-                            <path d="M5 10V21H19V10"/>
-                            <path d="M9 21V14H15V21"/>
-                            <path d="M16 5V3H19V8"/>
-                        </svg>
                     </div>
 
-                    <div class="service-details">
+                    <div class="service-info">
 
-                        <span class="service-category">
-                            SPACE REIMAGINED
-                        </span>
+                        <div class="service-meta">
+                            REDEFINE / RESTORE / RENEW
+                            <span>↗</span>
+                        </div>
 
                         <h3>Home Renovation</h3>
 
                         <p>
-                            Reimagine your home with thoughtful planning,
-                            premium materials and refined execution.
+                            Transform your existing home with
+                            considered layouts, premium finishes
+                            and meticulous execution.
                         </p>
 
                         <a href="#contact" class="service-link">
-                            Explore Service
-                            <span>↗</span>
+                            Discover Service <span>↗</span>
                         </a>
 
                     </div>
 
-                </div>
-
-            </article>
+                </article>
 
 
-            <!-- CARD 03 -->
-            <article class="service-card" data-index="2">
+                <!-- 03 BATHROOM RENOVATION -->
 
-                <div class="service-image">
+                <article class="service-card">
 
-                    <img
-                        src="assets/images/bathrooms.jpg"
-                        alt="Luxury marble bathroom renovation"
-                    >
+                    <div class="service-image">
 
-                    <div class="service-image-overlay"></div>
+                        <img
+                            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85"
+                            alt="Premium bathroom and contemporary interior"
+                            loading="eager"
+                        >
 
-                    <span class="service-number">03 / 04</span>
+                        <div class="image-shade"></div>
 
-                    <span class="service-tag">PRIVATE LUXURY</span>
+                        <div class="service-index">03</div>
 
-                </div>
+                        <div class="image-caption">
+                            PRIVATE LUXURY
+                        </div>
 
-                <div class="service-info">
-
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none">
-                            <path d="M4 12H20V15C20 18.3 17.3 21 14 21H10C6.7 21 4 18.3 4 15V12Z"/>
-                            <path d="M7 12V7C7 5.3 8.3 4 10 4C11.7 4 13 5.3 13 7V8"/>
-                            <path d="M4 15H2M20 15H22"/>
-                            <path d="M8 21V23M16 21V23"/>
-                        </svg>
                     </div>
 
-                    <div class="service-details">
+                    <div class="service-info">
 
-                        <span class="service-category">
-                            LUXURY SANCTUARIES
-                        </span>
+                        <div class="service-meta">
+                            MATERIAL / COMFORT / ELEGANCE
+                            <span>↗</span>
+                        </div>
 
                         <h3>Bathroom Renovation</h3>
 
                         <p>
-                            Turn everyday routines into exceptional
-                            experiences with sophisticated bathroom spaces.
+                            Create a personal retreat through
+                            refined materials, beautiful fittings
+                            and spa-inspired design.
                         </p>
 
                         <a href="#contact" class="service-link">
-                            Explore Service
-                            <span>↗</span>
+                            Discover Service <span>↗</span>
                         </a>
 
                     </div>
 
-                </div>
-
-            </article>
+                </article>
 
 
-            <!-- CARD 04 -->
-            <article class="service-card" data-index="3">
+                <!-- 04 INTERIOR DECOR -->
 
-                <div class="service-image">
+                <article class="service-card">
 
-                    <img
-                        src="assets/images/modular-kitchen1.jpg"
-                        alt="Elegant luxury interior decor"
-                    >
+                    <div class="service-image">
 
-                    <div class="service-image-overlay"></div>
+                        <img
+                            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85"
+                            alt="Luxury contemporary interior decor"
+                            loading="eager"
+                        >
 
-                    <span class="service-number">04 / 04</span>
+                        <div class="image-shade"></div>
 
-                    <span class="service-tag">CURATED LIVING</span>
+                        <div class="service-index">04</div>
 
-                </div>
+                        <div class="image-caption">
+                            THE ART OF LIVING
+                        </div>
 
-                <div class="service-info">
-
-                    <div class="service-icon">
-                        <svg viewBox="0 0 24 24" fill="none">
-                            <path d="M3 11L12 3L21 11"/>
-                            <path d="M5 10V21H19V10"/>
-                            <path d="M8 15H16V21H8Z"/>
-                            <path d="M12 3V7"/>
-                        </svg>
                     </div>
 
-                    <div class="service-details">
+                    <div class="service-info">
 
-                        <span class="service-category">
-                            THE ART OF LIVING
-                        </span>
+                        <div class="service-meta">
+                            AESTHETIC / PERSONALITY / DESIGN
+                            <span>↗</span>
+                        </div>
 
-                        <h3>Interiors & Decor</h3>
+                        <h3>Interior Décor</h3>
 
                         <p>
-                            Beautifully curated interiors that reflect
-                            your personality and elevate your lifestyle.
+                            Bring your personality to life through
+                            curated furniture, lighting, textures
+                            and beautiful finishing touches.
                         </p>
 
                         <a href="#contact" class="service-link">
-                            Explore Service
-                            <span>↗</span>
+                            Discover Service <span>↗</span>
                         </a>
 
                     </div>
 
-                </div>
+                </article>
 
-            </article>
-
-        </div>
-
-    </div>
-
-
-    <!-- BOTTOM LEFT CAROUSEL NAVIGATION -->
-<div class="services-controls" data-scene-reveal>
-
-        <div class="carousel-counter">
-
-            <span id="currentSlide">01</span>
-
-            <div class="progress-track">
-                <div
-                    class="progress-fill"
-                    id="progressFill"
-                ></div>
             </div>
 
-            <span class="total-slides">04</span>
-
         </div>
 
 
-        <div class="carousel-arrows">
+        <!-- Bottom navigation -->
 
-            <button
-                class="carousel-arrow"
-                id="servicePrev"
-                aria-label="Previous service"
-                type="button"
-            >
-                ←
-            </button>
+        <footer class="services-controls">
 
-            <button
-                class="carousel-arrow"
-                id="serviceNext"
-                aria-label="Next service"
-                type="button"
-            >
-                →
-            </button>
+            <div class="services-navigation">
 
-        </div>
+                <span class="slide-current" id="serviceCurrent">
+                    01
+                </span>
 
-    </div>
+                <div class="slide-line">
+                    <div id="serviceProgress"></div>
+                </div>
 
+                <span class="slide-total">04</span>
 
-    <!-- Decorative footer text -->
-    <div class="services-footer" data-scene-reveal>
-        <span>WORXURY</span>
-        <span>DESIGNED FOR LIVING. BUILT FOR LASTING IMPRESSIONS.</span>
-        <span>01 — 04</span>
+                <button
+                    id="servicePrev"
+                    class="slide-arrow"
+                    aria-label="Previous service"
+                    type="button"
+                >
+                    ←
+                </button>
+
+                <button
+                    id="serviceNext"
+                    class="slide-arrow"
+                    aria-label="Next service"
+                    type="button"
+                >
+                    →
+                </button>
+
+            </div>
+
+            <div class="services-signature">
+                <span></span>
+                DESIGNED FOR LIVING. BUILT FOR LASTING IMPRESSIONS.
+            </div>
+
+        </footer>
+
     </div>
 
 </section>
 
-<!-- Services Section Ends -->
-
-    </main>
 
 
+<!-- Services Section ends -->
+
+ 
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/hero.js"></script>
+    <script src="assets/js/services.js"></script>
 
 </body>
 </html>
